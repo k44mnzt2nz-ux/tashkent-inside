@@ -1,0 +1,439 @@
+{
+ "version": 1,
+ "settings": {
+  "telegram": "nawumevshiy",
+  "phone": "",
+  "email": "",
+  "instagram": ""
+ },
+ "places": [
+  {
+   "id": "chorsu",
+   "category": "sights",
+   "name": {
+    "ru": "Базар Чорсу",
+    "uz": "Chorsu bozori"
+   },
+   "short": {
+    "ru": "Бирюзовый купол и главный вкус старого города",
+    "uz": "Feruza gumbaz va eski shaharning asosiy ta’mi"
+   },
+   "description": {
+    "ru": "Один из самых известных базаров Ташкента в старой части города. Под большим куполом и вокруг него торгуют специями, сухофруктами, свежими продуктами и лепёшками. Лучше приходить утром: прохладнее и выбор богаче.",
+    "uz": "Toshkentning eski shahar qismidagi eng mashhur bozorlaridan biri. Katta gumbaz ostida va atrofida ziravorlar, quruq mevalar, yangi mahsulotlar va non sotiladi. Ertalab kelgan ma’qul: salqinroq va tanlov boy."
+   },
+   "address": {
+    "ru": "Старый город, метро «Чорсу»",
+    "uz": "Eski shahar, «Chorsu» metrosi"
+   },
+   "district": "shaykhantahur",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chorsu%20Bazaar%20in%20Tashkent.jpg?width=1280",
+   "gallery": [],
+   "price": 0,
+   "hours": {
+    "ru": "",
+    "uz": ""
+   },
+   "phone": "",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "Chorsu Bazaar, Tashkent",
+   "demo": false,
+   "featured": true,
+   "credit": {
+    "author": "Adam Harangozó",
+    "url": "https://commons.wikimedia.org/wiki/File:Chorsu_Bazaar_in_Tashkent.jpg"
+   }
+  },
+  {
+   "id": "minor",
+   "category": "sights",
+   "name": {
+    "ru": "Мечеть Минор",
+    "uz": "Minor masjidi"
+   },
+   "short": {
+    "ru": "Белоснежная мечеть у канала Анхор",
+    "uz": "Anhor kanali bo‘yidagi oppoq masjid"
+   },
+   "description": {
+    "ru": "Современная мечеть из светлого мрамора, открытая в 2014 году. Особенно красива на закате. Это действующий храм: одевайтесь скромно и соблюдайте тишину.",
+    "uz": "2014-yilda ochilgan oq marmarli zamonaviy masjid. Quyosh botayotganda ayniqsa chiroyli. Bu faol ibodatxona: odmi kiyining va sukut saqlang."
+   },
+   "address": {
+    "ru": "Юнусабадский район, у канала Анхор",
+    "uz": "Yunusobod tumani, Anhor bo‘yi"
+   },
+   "district": "yunusabad",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minor%20Mosque%20Tashkent.jpg?width=1280",
+   "gallery": [],
+   "price": 0,
+   "hours": {
+    "ru": "",
+    "uz": ""
+   },
+   "phone": "",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "Minor Mosque, Tashkent",
+   "demo": false,
+   "featured": true,
+   "credit": {
+    "author": "Yuriy Pavlovich, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Minor_Mosque_Tashkent.jpg"
+   }
+  },
+  {
+   "id": "hazrati-imam",
+   "category": "sights",
+   "name": {
+    "ru": "Комплекс Хазрати Имам",
+    "uz": "Hazrati Imom majmuasi"
+   },
+   "short": {
+    "ru": "Исторический духовный центр старого Ташкента",
+    "uz": "Eski Toshkentning tarixiy ma’naviy markazi"
+   },
+   "description": {
+    "ru": "Архитектурный ансамбль с мечетью, медресе Барак-хана и библиотекой, где хранится знаменитая древняя рукопись Корана. Приходите в спокойной закрытой одежде.",
+    "uz": "Masjid, Baroqxon madrasasi va qadimiy Qur’on qo‘lyozmasi saqlanadigan kutubxonani o‘z ichiga olgan me’moriy ansambl. Yopiq va odmi kiyimda keling."
+   },
+   "address": {
+    "ru": "Алмазарский район, старый город",
+    "uz": "Olmazor tumani, eski shahar"
+   },
+   "district": "almazar",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hazrati%20Imam%20complex.jpg?width=1280",
+   "gallery": [],
+   "price": 0,
+   "hours": {
+    "ru": "",
+    "uz": ""
+   },
+   "phone": "",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "Hazrati Imam Complex, Tashkent",
+   "demo": false,
+   "featured": false,
+   "credit": {
+    "author": "Mrjavokh1r",
+    "url": "https://commons.wikimedia.org/wiki/File:Hazrati_Imam_complex.jpg"
+   }
+  },
+  {
+   "id": "kosmonavtlar",
+   "category": "sights",
+   "name": {
+    "ru": "Станция «Космонавтлар»",
+    "uz": "«Kosmonavtlar» bekati"
+   },
+   "short": {
+    "ru": "Самая «космическая» станция метро",
+    "uz": "Metroning eng «koinot» bekati"
+   },
+   "description": {
+    "ru": "Станция ташкентского метро, посвящённая освоению космоса: керамические медальоны с портретами и глубокие синие тона. Достаточно билета на метро.",
+    "uz": "Koinotni o‘zlashtirishga bag‘ishlangan bekat: portretli sopol medalyonlar va to‘q ko‘k ranglar. Metro chiptasi yetarli."
+   },
+   "address": {
+    "ru": "Метро «Космонавтлар»",
+    "uz": "«Kosmonavtlar» metrosi"
+   },
+   "district": "mirabad",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kosmonavtlar%20metrosi%20bekati%202.jpg?width=1280",
+   "gallery": [],
+   "price": 0,
+   "hours": {
+    "ru": "",
+    "uz": ""
+   },
+   "phone": "",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "Kosmonavtlar metro, Tashkent",
+   "demo": false,
+   "featured": false,
+   "credit": {
+    "author": "Oqsaqol",
+    "url": "https://commons.wikimedia.org/wiki/File:Kosmonavtlar_metrosi_bekati_2.jpg"
+   }
+  },
+  {
+   "id": "demo-restaurant",
+   "category": "restaurants",
+   "name": {
+    "ru": "Anor Garden",
+    "uz": "Anor Garden"
+   },
+   "short": {
+    "ru": "Узбекская классика в современной подаче",
+    "uz": "Zamonaviy talqindagi o‘zbek klassikasi"
+   },
+   "description": {
+    "ru": "Пример карточки ресторана. Тёплый интерьер, плов из казана, сезонное меню и зал для семейных ужинов.",
+    "uz": "Restoran kartochkasi namunasi. Iliq interyer, qozon palovi, mavsumiy menyu va oilaviy kechki ovqat zali."
+   },
+   "address": {
+    "ru": "Мирабадский район (демо-адрес)",
+    "uz": "Mirobod tumani (namuna manzil)"
+   },
+   "district": "mirabad",
+   "image": "https://images.unsplash.com/photo-1780397453393-cfc5aac82666?auto=format&fit=crop&w=1400&q=78",
+   "gallery": [],
+   "price": 3,
+   "hours": {
+    "ru": "Ежедневно 11:00–23:00",
+    "uz": "Har kuni 11:00–23:00"
+   },
+   "phone": "+998 00 000-00-00",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "",
+   "demo": true,
+   "featured": true,
+   "credit": null
+  },
+  {
+   "id": "demo-cafe",
+   "category": "cafes",
+   "name": {
+    "ru": "Tong Coffee",
+    "uz": "Tong Coffee"
+   },
+   "short": {
+    "ru": "Спешелти-кофе и долгие завтраки",
+    "uz": "Specialty qahva va uzoq nonushtalar"
+   },
+   "description": {
+    "ru": "Пример карточки кафе. Обжарка небольшими партиями, свежая выпечка и розетки у каждого стола.",
+    "uz": "Kafe kartochkasi namunasi. Kichik partiyalarda qovurilgan qahva, yangi pishiriqlar va har stolda rozetka."
+   },
+   "address": {
+    "ru": "Яккасарайский район (демо-адрес)",
+    "uz": "Yakkasaroy tumani (namuna manzil)"
+   },
+   "district": "yakkasaray",
+   "image": "https://images.unsplash.com/photo-1778142375628-73010ebde16a?auto=format&fit=crop&w=1400&q=78",
+   "gallery": [],
+   "price": 2,
+   "hours": {
+    "ru": "Ежедневно 08:00–22:00",
+    "uz": "Har kuni 08:00–22:00"
+   },
+   "phone": "+998 00 000-00-00",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "",
+   "demo": true,
+   "featured": true,
+   "credit": null
+  },
+  {
+   "id": "demo-shop",
+   "category": "shops",
+   "name": {
+    "ru": "Atlas Concept",
+    "uz": "Atlas Concept"
+   },
+   "short": {
+    "ru": "Одежда локальных дизайнеров",
+    "uz": "Mahalliy dizaynerlar kiyimlari"
+   },
+   "description": {
+    "ru": "Пример карточки магазина. Капсульные коллекции, ткани с мотивами адраса и аксессуары ручной работы.",
+    "uz": "Do‘kon kartochkasi namunasi. Kapsula kolleksiyalar, adras naqshli matolar va qo‘lda yasalgan aksessuarlar."
+   },
+   "address": {
+    "ru": "Мирзо-Улугбекский район (демо-адрес)",
+    "uz": "Mirzo Ulug‘bek tumani (namuna manzil)"
+   },
+   "district": "mirzo",
+   "image": "https://images.unsplash.com/photo-1726128449240-6569b63355d2?auto=format&fit=crop&w=1400&q=78",
+   "gallery": [],
+   "price": 2,
+   "hours": {
+    "ru": "Пн–Сб 10:00–21:00",
+    "uz": "Du–Sha 10:00–21:00"
+   },
+   "phone": "+998 00 000-00-00",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "",
+   "demo": true,
+   "featured": true,
+   "credit": null
+  },
+  {
+   "id": "demo-beauty",
+   "category": "beauty",
+   "name": {
+    "ru": "Nafis Studio",
+    "uz": "Nafis Studio"
+   },
+   "short": {
+    "ru": "Волосы, ногти и уход без спешки",
+    "uz": "Soch, tirnoq va shoshilmasdan parvarish"
+   },
+   "description": {
+    "ru": "Пример карточки салона красоты. Стрижки и окрашивание, маникюр, уходовые процедуры по записи.",
+    "uz": "Go‘zallik saloni kartochkasi namunasi. Soch turmaklash va bo‘yash, manikyur, yozilish asosida parvarish."
+   },
+   "address": {
+    "ru": "Чиланзарский район (демо-адрес)",
+    "uz": "Chilonzor tumani (namuna manzil)"
+   },
+   "district": "chilanzar",
+   "image": "https://images.unsplash.com/photo-1781450090585-1a511b7066d9?auto=format&fit=crop&w=1400&q=78",
+   "gallery": [],
+   "price": 2,
+   "hours": {
+    "ru": "Ежедневно 10:00–20:00",
+    "uz": "Har kuni 10:00–20:00"
+   },
+   "phone": "+998 00 000-00-00",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "",
+   "demo": true,
+   "featured": false,
+   "credit": null
+  },
+  {
+   "id": "demo-fun",
+   "category": "fun",
+   "name": {
+    "ru": "Neon Bowl",
+    "uz": "Neon Bowl"
+   },
+   "short": {
+    "ru": "Боулинг и вечера с друзьями",
+    "uz": "Bouling va do‘stlar bilan kechalar"
+   },
+   "description": {
+    "ru": "Пример карточки развлекательного центра. Неоновые дорожки, настольные игры и бар безалкогольных напитков.",
+    "uz": "Ko‘ngilochar markaz kartochkasi namunasi. Neon yo‘laklar, stol o‘yinlari va salqin ichimliklar bari."
+   },
+   "address": {
+    "ru": "Шайхантахурский район (демо-адрес)",
+    "uz": "Shayxontohur tumani (namuna manzil)"
+   },
+   "district": "shaykhantahur",
+   "image": "https://images.unsplash.com/photo-1650314200456-a19942fd1c19?auto=format&fit=crop&w=1400&q=78",
+   "gallery": [],
+   "price": 2,
+   "hours": {
+    "ru": "Ежедневно 12:00–02:00",
+    "uz": "Har kuni 12:00–02:00"
+   },
+   "phone": "+998 00 000-00-00",
+   "telegram": "",
+   "instagram": "",
+   "website": "",
+   "mapQuery": "",
+   "demo": true,
+   "featured": false,
+   "credit": null
+  }
+ ],
+ "deals": [
+  {
+   "id": "demo-deal-coffee",
+   "type": "discount",
+   "placeId": "demo-cafe",
+   "title": {
+    "ru": "Кофе в подарок к завтраку",
+    "uz": "Nonushtaga qahva sovg‘a"
+   },
+   "description": {
+    "ru": "Демо-акция: по будням до 11:00.",
+    "uz": "Namuna aksiya: ish kunlari 11:00 gacha."
+   },
+   "value": "1+1",
+   "start": "",
+   "end": "2027-12-31",
+   "image": "",
+   "demo": true
+  },
+  {
+   "id": "demo-deal-beauty",
+   "type": "discount",
+   "placeId": "demo-beauty",
+   "title": {
+    "ru": "Скидка на первый визит",
+    "uz": "Birinchi tashrifga chegirma"
+   },
+   "description": {
+    "ru": "Демо-акция для новых гостей салона.",
+    "uz": "Salonning yangi mehmonlari uchun namuna aksiya."
+   },
+   "value": "−20%",
+   "start": "",
+   "end": "2027-12-31",
+   "image": "",
+   "demo": true
+  },
+  {
+   "id": "demo-deal-shop",
+   "type": "discount",
+   "placeId": "demo-shop",
+   "title": {
+    "ru": "Зимняя капсула",
+    "uz": "Qishki kapsula"
+   },
+   "description": {
+    "ru": "Демо-акция на коллекцию сезона.",
+    "uz": "Mavsum kolleksiyasiga namuna aksiya."
+   },
+   "value": "−30%",
+   "start": "",
+   "end": "2027-02-28",
+   "image": "",
+   "demo": true
+  },
+  {
+   "id": "demo-event-bowl",
+   "type": "event",
+   "placeId": "demo-fun",
+   "title": {
+    "ru": "Турнир по боулингу",
+    "uz": "Bouling turniri"
+   },
+   "description": {
+    "ru": "Демо-событие: команды по 4 человека.",
+    "uz": "Namuna tadbir: 4 kishilik jamoalar."
+   },
+   "value": "",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "image": "",
+   "demo": true
+  },
+  {
+   "id": "demo-event-dinner",
+   "type": "event",
+   "placeId": "demo-restaurant",
+   "title": {
+    "ru": "Вечер живой музыки",
+    "uz": "Jonli musiqa kechasi"
+   },
+   "description": {
+    "ru": "Демо-событие: камерный концерт во время ужина.",
+    "uz": "Namuna tadbir: kechki ovqat paytida kichik konsert."
+   },
+   "value": "",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "image": "",
+   "demo": true
+  }
+ ]
+}
