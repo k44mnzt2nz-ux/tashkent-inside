@@ -10,6 +10,7 @@
   {
    "id": "chorsu",
    "category": "sights",
+   "district": "shaykhantahur",
    "name": {
     "ru": "Базар Чорсу",
     "uz": "Chorsu bozori"
@@ -26,25 +27,21 @@
     "ru": "Старый город, метро «Чорсу»",
     "uz": "Eski shahar, «Chorsu» metrosi"
    },
-   "district": "shaykhantahur",
-   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chorsu%20Bazaar%20in%20Tashkent.jpg?width=1280",
-   "gallery": [],
-   "price": 0,
    "hours": {
     "ru": "",
     "uz": ""
    },
+   "price": 0,
    "phone": "",
    "telegram": "",
    "instagram": "",
    "website": "",
    "mapQuery": "Chorsu Bazaar, Tashkent",
-   "demo": false,
+   "image": "uploads/myax5hrr-z4yji.jpg",
+   "gallery": [],
    "featured": true,
-   "credit": {
-    "author": "Adam Harangozó",
-    "url": "https://commons.wikimedia.org/wiki/File:Chorsu_Bazaar_in_Tashkent.jpg"
-   }
+   "demo": false,
+   "credit": null
   },
   {
    "id": "minor",
